@@ -44,4 +44,4 @@ jupyter notebook student_dropout.ipynb
 
 ## License
 
-All rights reserved. You can read the code, but if you want to use any of it, please ask first and give credit. The code belongs to our group, and the data has its own license (see above). See [LICENSE](LICENSE).
+You're welcome to read the code and learn from it. If you'd like to use it in your own project, please send us a message first. We're happy to hear from you. The details are in the [LICENSE](LICENSE) file. The data has its own license, see above.
