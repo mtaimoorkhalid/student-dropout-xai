@@ -41,3 +41,7 @@ jupyter notebook student_dropout.ipynb
 ## Data
 
 [Predict Students' Dropout and Academic Success](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success) by Realinho and others, from the UCI Machine Learning Repository, licence CC BY 4.0.
+
+## License
+
+All rights reserved. You can read the code, but if you want to use any of it, please ask first and give credit. The code belongs to our group, and the data has its own license (see above). See [LICENSE](LICENSE).
